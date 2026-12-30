@@ -18,6 +18,16 @@ analytics, demonstrating the practical application of
 generative AI, data analytics and full-stack software
 engineering to real-world travel challenges.
 
+## 🎥 Project Demonstration
+
+Watch our FlyWise screencast to explore the application's AI-powered travel recommendations, flight price analysis and interactive user interface.
+
+[![Watch the FlyWise Demo](https://img.youtube.com/vi/yrThH4vW6BI/hqdefault.jpg)](https://youtu.be/yrThH4vW6BI)
+
+▶ [Watch the full project demonstration on YouTube](https://www.youtube.com/watch?v=yrThH4vW6BI)
+
+
+
 ## 🏆 Hackathon Information
 
 - **Event:** GreatUniHack 2025
