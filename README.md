@@ -1,9 +1,36 @@
-# 🛫 FlyWise
+# 🛫 FlyWise — AI-Powered Travel Intelligence
 
-**FlyWise** is an AI-powered travel companion that helps you decide whether to **book your flight now or wait**, and recommends the best **hotels** using **Google Gemini AI**.  
-It combines flight analytics, price intelligence, and generative AI to make smarter travel decisions.
+Developed as a collaborative team project during
+[GreatUniHack 2025](https://greatunihack2025.devpost.com/)
+for the **Booking.com challenge**, FlyWise is an AI-powered
+travel intelligence platform designed to help travellers
+make smarter, data-driven booking decisions.
+
+FlyWise combines flight price analytics, price volatility
+analysis and **Google Gemini AI** to help users determine
+whether to **book their flights now or wait**, while providing
+personalised hotel recommendations based on their budget
+and travel preferences.
+
+The application integrates a React frontend, a Python FastAPI
+backend and an optional Node.js/Express service with Snowflake
+analytics, demonstrating the practical application of
+generative AI, data analytics and full-stack software
+engineering to real-world travel challenges.
+
+## 🏆 Hackathon Information
+
+- **Event:** GreatUniHack 2025
+- **Challenge:** Booking.com
+- **Project:** FlyWise
+- **Project Type:** Collaborative Hackathon Project
+- **Focus Areas:** Generative AI, Travel Intelligence,
+  Data Analytics and Full-Stack Development
+- **Official Hackathon Website:**
+  [GreatUniHack 2025 – Devpost](https://greatunihack2025.devpost.com/)
 
 ---
+
 
 ## ✨ Features
 
