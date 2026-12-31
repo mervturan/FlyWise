@@ -1,10 +1,29 @@
+
 # 🛫 FlyWise — AI-Powered Travel Intelligence
+
+[![GreatUniHack](https://img.shields.io/badge/Hackathon-GreatUniHack%202025-blue)](https://greatunihack2025.devpost.com/)
+![Booking.com](https://img.shields.io/badge/Challenge-Booking.com-003580?logo=bookingdotcom&logoColor=white)
+![University](https://img.shields.io/badge/University-Manchester-660099)
+![Team Project](https://img.shields.io/badge/Project-Team%20Collaboration-64748B)
+
+![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4?logo=googlegemini&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/Frontend-React-149ECA?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Build-Vite-646CFF?logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Analytics-Snowflake-29B5E8?logo=snowflake&logoColor=white)
+
+![Generative AI](https://img.shields.io/badge/AI-Generative%20AI-8B5CF6)
+![Data Analytics](https://img.shields.io/badge/Data-Analytics-FF9800)
+![Full Stack](https://img.shields.io/badge/Development-Full%20Stack-007ACC)
+![Travel Intelligence](https://img.shields.io/badge/Domain-Travel%20Intelligence-0891B2)
 
 Developed as a collaborative team project during
 [GreatUniHack 2025](https://greatunihack2025.devpost.com/)
-for the **Booking.com challenge**, FlyWise is an AI-powered
-travel intelligence platform designed to help travellers
-make smarter, data-driven booking decisions.
+at The University of Manchester for the **Booking.com challenge**,
+FlyWise is an AI-powered travel intelligence platform designed
+to help travellers make smarter, data-driven booking decisions.
 
 FlyWise combines flight price analytics, price volatility
 analysis and **Google Gemini AI** to help users determine
@@ -20,7 +39,9 @@ engineering to real-world travel challenges.
 
 ## 🎥 Project Demonstration
 
-Watch our FlyWise screencast to explore the application's AI-powered travel recommendations, flight price analysis and interactive user interface.
+Watch our FlyWise screencast to explore the application's
+AI-powered travel recommendations, flight price analysis
+and interactive user interface.
 
 [![Watch the FlyWise Demo](https://img.youtube.com/vi/yrThH4vW6BI/hqdefault.jpg)](https://youtu.be/yrThH4vW6BI)
 
